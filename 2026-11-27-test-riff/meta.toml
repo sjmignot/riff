@@ -4,7 +4,7 @@ tags = ["test"]
 bpm = 100.0
 key = "Em"
 transcribed_take = 1
-abc_hash = "feb44455bdabd70f"
+abc_hash = "f748c59b65fbd64d"
 
 [[takes]]
 id = 1
@@ -12,3 +12,4 @@ file = "001.flac"
 recorded = "2026-11-27T21:30:12"
 sample_rate = 44100
 duration_s = 5.3
+detector = "poly"

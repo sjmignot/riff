@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test riff</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/abcjs@6.4.4/abcjs-audio.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><a href="../index.html">riffbook</a></nav>
+<main>
+<h1>Test riff</h1>
+<p class="meta">key Em · 100 bpm · 4/4 · 1 take <span class="tag">test</span></p>
+<div class="score" id="score-riff"></div>
+<div class="synth" id="synth-riff"></div>
+<pre class="abc-src" hidden data-score="score-riff" data-synth="synth-riff">X:1
+T:Test riff
+M:4/4
+L:1/16
+Q:1/4=100
+K:Em clef=treble-8
+% riffbook: from take 001. Edit freely; `riff transcribe --force` regenerates.
+E,2G,2 A,2^A,2 B,2D2 E2D2 | B,2A,2 G,2E,2 E,8- | E,z12z3 |]
+</pre>
+<h2>Takes</h2>
+<div class="take"><span>take 001 · 5.3s</span><audio controls preload="none" src="2026-11-27-test-riff/001.flac"></audio></div>
+<h2>Tab</h2>
+<pre class="tab">F|-------------------------|----------------------|--------------------|
+C|-------------------------|----------------------|--------------------|
+G|-------------------------|----------------------|--------------------|
+D|----------------0--2--0--|----------------------|--------------------|
+A|-------0--1--2-----------|-2--0-----------------|--------------------|
+E|-0--3--------------------|-------3--0--0--------|--------------------|
+
+</pre>
+<details><summary>ABC source</summary><pre>X:1
+T:Test riff
+M:4/4
+L:1/16
+Q:1/4=100
+K:Em clef=treble-8
+% riffbook: from take 001. Edit freely; `riff transcribe --force` regenerates.
+E,2G,2 A,2^A,2 B,2D2 E2D2 | B,2A,2 G,2E,2 E,8- | E,z12z3 |]
+</pre></details>
+<p class="meta id">2026-11-27-test-riff</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js"></script>
+<script>
+document.querySelectorAll("pre.abc-src").forEach(function (pre) {
+  var visual = ABCJS.renderAbc(pre.dataset.score, pre.textContent, {
+    responsive: "resize", add_classes: true, paddingleft: 0, paddingright: 0
+  })[0];
+  var el = document.getElementById(pre.dataset.synth);
+  if (!el) return;
+  if (!ABCJS.synth.supportsAudio()) { el.textContent = "(audio playback not supported in this browser)"; return; }
+  var ctl = new ABCJS.synth.SynthController();
+  ctl.load(el, null, { displayLoop: true, displayRestart: true, displayPlay: true, displayProgress: true, displayWarp: true });
+  ctl.setTune(visual, false, { program: 25 }).catch(function (e) { console.warn("synth", e); });
+});
+</script>
+</body>
+</html>

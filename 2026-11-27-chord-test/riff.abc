@@ -1,0 +1,8 @@
+X:1
+T:Chord test
+M:4/4
+L:1/16
+Q:1/4=100
+K:Em clef=treble-8
+% riffbook: from take 001. Edit freely; `riff transcribe --force` regenerates.
+"Em"[E,B,EGe]8 "G"[G,B,DGB]8 | "D"[DAdf]8 "C"[CEGce]8 | e2d2 B2G2 "Em"[E,B,EGe]8 |]

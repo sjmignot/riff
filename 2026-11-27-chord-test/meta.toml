@@ -1,0 +1,15 @@
+title = "Chord test"
+created = "2026-11-27T21:48:14"
+tags = ["test"]
+bpm = 100.0
+key = "Em"
+transcribed_take = 1
+abc_hash = "27957aebc3d81009"
+
+[[takes]]
+id = 1
+file = "001.flac"
+recorded = "2026-11-27T21:48:14"
+sample_rate = 44100
+duration_s = 7.8
+detector = "poly"
