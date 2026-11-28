@@ -2,5 +2,5 @@
 bpm = 100.0
 meter = "4/4"
 grid = 16
-tuning = ["E2", "A2", "D3", "G3", "B3", "E4"]
+tuning = ["E2", "A2", "D3", "G3", "C3", "F4"]
 guitar_clef = true
